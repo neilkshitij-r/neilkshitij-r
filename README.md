@@ -2,7 +2,7 @@
 **neilkshitij-r/neilkshitij-r** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
 -->
 
-<h1 align="center">Hey there, I'm Kshitij Ray 👋</h1>
+<h1 align="center">Hey there, I'm Neilkshitij Ray 👋</h1>
 
 <h3 align="center">Computer Science Student | Software Developer | Product Builder</h3>
 
